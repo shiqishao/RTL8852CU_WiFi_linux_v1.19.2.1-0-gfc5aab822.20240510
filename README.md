@@ -1,0 +1,1 @@
+# RTL8852CU_WiFi_linux_v1.19.2.1-0-gfc5aab822.20240510
